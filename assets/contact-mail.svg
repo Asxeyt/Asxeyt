@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="266" height="64" viewBox="0 0 266 64">
-<style>.i{animation:f 2.8s ease-in-out -1.4s infinite}@keyframes f{0%,100%{transform:translateY(3px)}50%{transform:translateY(-4px)}}@media(prefers-reduced-motion:reduce){.i{animation:none}}</style>
-<g class="i"><rect x="4" y="8" width="258" height="48" rx="12" fill="#242938"/><rect x="18" y="21" width="28" height="22" rx="4" fill="#ea4335"/><path d="M20 24l12 10 12-10" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="58" y="38" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600">asxeyttelos@gmail.com</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="68" height="84" viewBox="0 0 68 84">
+<style>.i{animation:f 2.8s ease-in-out -1.4s infinite;transform-box:fill-box;transform-origin:center}@keyframes f{0%,100%{transform:translateY(5px) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2deg)}}@media(prefers-reduced-motion:reduce){.i{animation:none}}</style>
+<g transform="translate(6 14)"><g class="i"><g transform="scale(0.21875)"><svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="60" fill="#242938"/>
+<path d="M41.6364 203.028H73.4545V125.755L28 91.6646V189.392C28 196.937 34.1136 203.028 41.6364 203.028Z" fill="#4285F4"/>
+<path d="M182.545 203.028H214.364C221.909 203.028 228 196.915 228 189.392V91.6646L182.545 125.755" fill="#34A853"/>
+<path d="M182.545 66.6643V125.755L228 91.6643V73.4825C228 56.6189 208.75 47.0052 195.273 57.1189" fill="#FBBC04"/>
+<path d="M73.4545 125.755V66.6646L128 107.574L182.545 66.6646V125.755L128 166.665" fill="#EA4335"/>
+<path d="M28 73.4825V91.6643L73.4545 125.755V66.6643L60.7273 57.1189C47.2273 47.0052 28 56.6189 28 73.4825Z" fill="#C5221F"/>
+</svg></g></g></g>
 </svg>
